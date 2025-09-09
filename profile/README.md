@@ -4,6 +4,18 @@
 
 XARF v4 provides a unified, structured format for reporting cyber abuse incidents including spam, phishing, malware, network attacks, and more. Built for automation, integration, and industry-wide adoption.
 
+## 🌐 Internet Ecosystem Coverage
+
+XARF enables standardized abuse reporting between all major internet infrastructure providers:
+
+- **🏢 Hosting Providers** - Report compromised websites, malware hosting, phishing sites
+- **🌐 Internet Service Providers (ISPs)** - Network abuse, botnet infections, spam sources
+- **📝 Domain Registrars** - Malicious domain registrations, trademark violations
+- **🗂️ Domain Registries** - Registry-level abuse patterns, DNS security issues
+- **☁️ Cloud Providers** - Infrastructure abuse, compromised instances, malicious services
+- **🔒 Security Vendors** - Threat intelligence sharing, vulnerability disclosures
+- **🏛️ Law Enforcement** - Evidence collection, cross-jurisdiction reporting
+
 ## 🚀 Quick Start
 
 ```bash
@@ -81,13 +93,13 @@ report = parser.parse(json_data)
 - [x] Sample data collection
 - [ ] Community feedback integration
 
-### Beta (Q1 2024)  
+### Beta (Next Phase)  
 - [ ] Complete class coverage (all 7)
 - [ ] JavaScript & Go parsers
 - [ ] XARF v3 compatibility layer
 - [ ] Advanced validation rules
 
-### Stable (Q2 2024)
+### Stable (Future)
 - [ ] Production-ready performance
 - [ ] SIEM integrations
 - [ ] Industry pilot programs

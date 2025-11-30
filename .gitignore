@@ -1,0 +1,25 @@
+# AI Tool Coordination (auto-generated, do not commit)
+.claude/
+.claude-flow/
+.swarm/
+.aider/
+.cursor/
+.copilot/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log

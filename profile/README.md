@@ -85,26 +85,6 @@ report = parser.parse(json_data)
 - **📈 Scalable**: Handles high-volume security operations
 - **🔗 Interoperable**: Works with existing security tools
 
-## 🛣️ Roadmap
-
-### Alpha (Current)
-- [x] Core specification complete
-- [x] Python parser for 3 classes
-- [x] Sample data collection
-- [ ] Community feedback integration
-
-### Beta (Next Phase)  
-- [ ] Complete class coverage (all 7)
-- [ ] JavaScript & Go parsers
-- [ ] XARF v3 compatibility layer
-- [ ] Advanced validation rules
-
-### Stable (Future)
-- [ ] Production-ready performance
-- [ ] SIEM integrations
-- [ ] Industry pilot programs
-- [ ] Conference presentations
-
 ## 🤝 Get Involved
 
 - **📖 Documentation**: Start with [XARF v4 Specification](https://github.com/xarf/xarf-spec)

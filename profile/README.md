@@ -19,8 +19,8 @@ XARF enables standardized abuse reporting between all major internet infrastruct
 ## 🚀 Quick Start
 
 ```bash
-# Install Python parser (Alpha)
-pip install xarf-parser==4.0.0a1
+# Install the Python parser (Alpha — not yet on PyPI, install from source)
+pip install git+https://github.com/xarf/xarf-python.git
 
 # Parse a XARF report
 from xarf import XARFParser
@@ -37,12 +37,12 @@ report = parser.parse(json_data)
 - Implementation guides
 - Migration from XARF v3
 
-### 🐍 [xarf-parser-python](https://github.com/xarf/xarf-parser-python) 
+### 🐍 [xarf-python](https://github.com/xarf/xarf-python) 
 **Python Parser Library (Alpha)**
 - Parse & validate XARF v4 reports
 - Type-safe Pydantic models
 - Support for 3 core abuse classes
-- PyPI package ready
+- Install from source (PyPI release coming)
 
 ## 🗂️ Seven Abuse Classes
 
